@@ -49,7 +49,7 @@ export default function Hero() {
 
           {/* Role */}
           <h2 className="mt-7 text-2xl font-semibold leading-tight text-zinc-300 sm:text-3xl">
-            Full-Stack Developer &{" "}
+            Python Developer &{" "}
             <span className="text-violet-400">
               AI Enthusiast
             </span>
