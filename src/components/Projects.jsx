@@ -2,6 +2,37 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "LLM Cost Autopilot",
+    subtitle: "Intelligent LLM Cost Optimization",
+    description:
+      "An intelligent LLM routing system that classifies prompt complexity and routes requests across multiple AI providers to balance response quality and inference costs.",
+    date: "2026",
+    icon: "AI",
+    technologies: ["Python", "FastAPI", "Scikit-learn", "OpenAI", "Anthropic", "Groq"],
+    github: "https://github.com/Himanshu79-ctrl/llm-cost-autopilot",
+    live: "https://llm-cost-autopilot-iota.vercel.app/",
+  },
+  {
+  title: "SecureAgent",
+  subtitle: "Agentic AI Code Security Analyzer",
+  description:
+    "An AI-powered code security analyzer that uses Bandit, LangGraph, and Groq LLMs to detect potential Python vulnerabilities, retrieve relevant MITRE CWE security guidance through RAG, and validate vulnerability triage decisions using a bounded agentic workflow.",
+  date: "2026",
+  icon: "AI",
+  technologies: [
+    "Python",
+    "Django",
+    "Bandit",
+    "LangGraph",
+    "Groq LLM",
+    "RAG",
+    "ChromaDB",
+    "MITRE CWE"
+  ],
+  github: "https://github.com/Himanshu79-ctrl/SecureAgent",
+  live: "https://secureagent.vercel.app/",
+},
+  {
     title: "ResearchMind",
     subtitle: "Multi-Agent Research Assistant",
     description:
@@ -10,6 +41,7 @@ const projects = [
     icon: "AI",
     technologies: ["LangChain", "Groq", "Tavily", "Streamlit"],
     github: "https://github.com/",
+    live: "https://multi-agent-research-assistant-asmqfe78h3imt4njyen6yh.streamlit.app/",
   },
   {
     title: "Nexora",
@@ -26,6 +58,7 @@ const projects = [
       "WebSockets",
     ],
     github: "https://github.com/",
+    live: "#",
   },
   {
     title: "convoX",
@@ -34,14 +67,9 @@ const projects = [
       "A real-time chat application with JWT authentication, WebSockets, Django Channels and Redis for concurrent chat rooms.",
     date: "Apr 2026",
     icon: "CX",
-    technologies: [
-      "React",
-      "Django",
-      "DRF",
-      "WebSockets",
-      "Redis",
-    ],
+    technologies: ["React","Django","DRF","WebSockets","Redis",],
     github: "https://github.com/",
+    live: "https://convox-1-0l8s.onrender.com/",
   },
 ];
 
@@ -137,16 +165,32 @@ export default function Projects() {
                 ))}
               </div>
 
-              {/* Project Link */}
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noreferrer"
-                className="mt-6 flex items-center gap-2 text-xs text-zinc-500 transition group-hover:text-white"
-              >
-                View Project
-                <span className="text-sm">↗</span>
-              </a>
+              
+              {/* Project Links */}
+              <div className="mt-6 flex flex-wrap items-center gap-37">
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-2 text-xs text-zinc-500 transition hover:text-white"
+                >
+                  View Code
+                  <span className="text-sm">↗</span>
+                </a>
+
+                {project.live && (
+                  <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex items-center gap-2 text-xs text-violet-400 transition hover:text-violet-300"
+                  >
+                    Live Demo
+                    <span className="text-sm">↗</span>
+                  </a>
+                )}
+              </div>
+
 
             </motion.article>
           ))}
