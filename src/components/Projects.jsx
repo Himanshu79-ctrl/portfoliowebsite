@@ -58,7 +58,7 @@ const projects = [
       "WebSockets",
     ],
     github: "https://github.com/",
-    live: "#",
+    live: "https://nexora-sandy-five-53.vercel.app/",
   },
   {
     title: "convoX",
