@@ -2,35 +2,43 @@
 import { motion } from "framer-motion";
 import { Briefcase, ExternalLink } from "lucide-react";
 
+
 const experiences = [
   {
-    company: "GoldSuree",
-    role: "Web Developer Intern",
+    company: "VyorAI",
+    role: "Software Development Intern",
     duration: "Oct 2026 — Present",
-    category: "Web Development",
-    website: "https://gold-suree.vercel.app/",
-    
-points: [
-  "Designed and developed a complete business website from scratch for GoldSuree using React.js, Vite, and Tailwind CSS.",
-  "Built responsive website pages and interactive components to showcase the business and its services.",
-  "Implemented a modern UI with smooth animations and a consistent design across desktop and mobile devices.",
-  "Integrated direct customer contact options to help potential customers connect with the business.",
-],
-
-    technologies: ["React.js", "Vite", "Tailwind CSS"],
+    category: "Software Development",
+    points: [
+      "Developed full-stack modules for role-based management applications using Django REST Framework, PostgreSQL, and React.",
+      "Designed REST APIs secured with JWT authentication and role-based access control (RBAC).",
+      "Prevented duplicate bookings and over-enrollment using database transactions, row-level locking, and uniqueness constraints.",
+      "Wrote automated tests for backend workflows to verify permissions and business rules.",
+    ],
+    technologies: [
+      "Python",
+      "Django REST Framework",
+      "PostgreSQL",
+      "React.js",
+      "JWT",
+    ],
   },
   {
-    company: "Oasis Infobyte",
-    role: "Frontend Developer Intern",
-    duration: "May 2024 — June 2024",
-    category: "Frontend Development",
+    company: "GoldSuree",
+    role: "Freelance Web Developer",
+    duration: "Oct 2026 — Present",
+    category: "Freelance Development",
+    website: "https://www.goldsuree.in/",
     points: [
-      "Developed a Temperature Converter Web Application using HTML, CSS, and JavaScript.",
-      "Designed and built a Personal Portfolio Website to showcase projects and skills.",
-      "Gained hands-on experience in responsive web design and UI/UX best practices.",
-      "Created responsive front-end interfaces using HTML, CSS, and JavaScript.",
+      "Developed and delivered a complete business website using React.js, Vite, and Tailwind CSS based on client requirements.",
+      "Implemented responsive interfaces and optimized the website for desktop and mobile devices.",
+      "Continue maintaining and improving the live business website.",
     ],
-    technologies: ["HTML", "CSS", "JavaScript"],
+    technologies: [
+      "React.js",
+      "Vite",
+      "Tailwind CSS",
+    ],
   },
 ];
 
