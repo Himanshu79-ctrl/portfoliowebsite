@@ -8,12 +8,12 @@ import {
 
 const stats = [
   {
-    value: "500+",
+    value: "600+",
     label: "DSA Problems",
     icon: Trophy,
   },
   {
-    value: "1670",
+    value: "1734",
     label: "LeetCode Rating",
     icon: Code2,
   },
